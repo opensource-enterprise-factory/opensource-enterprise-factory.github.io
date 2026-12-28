@@ -10,6 +10,7 @@ Publication GitHub Pages depuis `main` et domaine personnalisé défini dans `CN
 
 - `index.html` / `en/index.html` : vision, mission, produits et partenaires.
 - `produits.html` : catalogue en développement.
+- `data-engineering.html` / `en/data-engineering.html` : présentation publique du programme EDE 2027 (ingénieurs, commerciaux, investisseurs) ; informations expurgées, dépôt technique privé, aucun engagement commercial ou financier.
 - `partenaires-esn.html`, `partenaires-cloud.html` : modèles de collaboration proposés.
 - `engineering.html` : standard OSEF-ENG-012 en phase pilote.
 - `admission.html` : parcours d'admission à valider.
